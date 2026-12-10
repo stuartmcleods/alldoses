@@ -1,0 +1,841 @@
+[
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 159.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 199.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 259.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 284.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 309.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmica",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 319.99,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 163.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 173.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 232.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 259.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 279.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 299.49,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 148,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 188,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 248,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 278,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 288,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 298,
+  "sourceUrl": "https://www.chemist-4-u.com/mounjaro-injections",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 179.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 194.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 249.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 279.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 299.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 309.99,
+  "sourceUrl": "https://support.medexpress.co.uk/en/articles/670418-how-much-does-mounjaro-cost-and-what-are-my-options",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 174.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 199.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 249.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 279.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 299.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 319.99,
+  "sourceUrl": "https://www.theindependentpharmacy.co.uk/weight-loss/guides/mounjaro-price-change-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From the pharmacy's price guide. Its product page shows Mounjaro from \u00a3149.99, so check at checkout."
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 199,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 225,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 275,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 300,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 325,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 335,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/blogs/weight-management-advice/mounjaro-pricing-update",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 159.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 179.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 249.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 279.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 289.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "pharmacy-online",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 309.99,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 59.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "wasPrice": 99.99
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 124.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 154.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 184.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 204.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "medexpress",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 249.99,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 99.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 119.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 149.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 179.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 199.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "lloyds",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 249.99,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 113.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 117.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 127.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 156.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 195.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist-click",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 259.99,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 114.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 129.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 144.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 169.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 189.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "independent-pharmacy",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 259.99,
+  "sourceUrl": "https://theindependentpharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "wegovy-pill",
+  "strength": "1.5mg",
+  "price": 99,
+  "sourceUrl": "https://www.chemist-4-u.com/guides/weight-loss/wegovy-prices/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "wegovy-pill",
+  "strength": "4mg",
+  "price": 99,
+  "sourceUrl": "https://www.chemist-4-u.com/guides/weight-loss/wegovy-prices/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "wegovy-pill",
+  "strength": "9mg",
+  "price": 119,
+  "sourceUrl": "https://www.chemist-4-u.com/guides/weight-loss/wegovy-prices/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "wegovy-pill",
+  "strength": "25mg",
+  "price": 199,
+  "sourceUrl": "https://www.chemist-4-u.com/guides/weight-loss/wegovy-prices/",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "zava",
+  "product": "wegovy-pill",
+  "strength": "1.5mg",
+  "price": 97.99,
+  "sourceUrl": "https://www.zavamed.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "zava",
+  "product": "wegovy-pill",
+  "strength": "4mg",
+  "price": 117.99,
+  "sourceUrl": "https://www.zavamed.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "zava",
+  "product": "wegovy-pill",
+  "strength": "9mg",
+  "price": 127.99,
+  "sourceUrl": "https://www.zavamed.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "zava",
+  "product": "wegovy-pill",
+  "strength": "25mg",
+  "price": 187.99,
+  "sourceUrl": "https://www.zavamed.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "asda",
+  "product": "wegovy-pill",
+  "strength": "1.5mg",
+  "price": 98.97,
+  "sourceUrl": "https://onlinedoctor.asda.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "asda",
+  "product": "wegovy-pill",
+  "strength": "4mg",
+  "price": 123.97,
+  "sourceUrl": "https://onlinedoctor.asda.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "asda",
+  "product": "wegovy-pill",
+  "strength": "9mg",
+  "price": 148.97,
+  "sourceUrl": "https://onlinedoctor.asda.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "asda",
+  "product": "wegovy-pill",
+  "strength": "25mg",
+  "price": 198.97,
+  "sourceUrl": "https://onlinedoctor.asda.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock"
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "0.8mg",
+  "price": 75,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "2.5mg",
+  "price": 94,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "5.5mg",
+  "price": 114,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "9mg",
+  "price": 139,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "14.5mg",
+  "price": 159,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "chemist4u",
+  "product": "foundayo",
+  "strength": "17.2mg",
+  "price": 169,
+  "sourceUrl": "https://www.chemist-4-u.com/foundayo",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "The page text also quotes \u00a3109 to \u00a3199 a month. Check at checkout."
+ },
+ {
+  "provider": "numan",
+  "product": "trt",
+  "strength": "injection",
+  "price": 129,
+  "sourceUrl": "https://numan.com/low-testosterone/trt",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Includes follow-up blood tests and consultations. Diagnostic assessment up to \u00a3149 first."
+ },
+ {
+  "provider": "numan",
+  "product": "trt",
+  "strength": "gel",
+  "price": 99,
+  "sourceUrl": "https://numan.com/low-testosterone/trt",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Includes follow-up blood tests and consultations. Diagnostic assessment up to \u00a3149 first."
+ },
+ {
+  "provider": "numan",
+  "product": "trt",
+  "strength": "oral",
+  "price": 89,
+  "sourceUrl": "https://numan.com/low-testosterone/trt",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Includes follow-up blood tests and consultations. Diagnostic assessment up to \u00a3149 first."
+ },
+ {
+  "provider": "manual",
+  "product": "trt",
+  "strength": "injection",
+  "price": 110,
+  "sourceUrl": "https://www.manual.co/testosterone-replacement-therapy/pricing",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Monitoring blood tests \u00a349.95 each and consultations are extra."
+ },
+ {
+  "provider": "manual",
+  "product": "trt",
+  "strength": "gel",
+  "price": 100,
+  "sourceUrl": "https://www.manual.co/testosterone-replacement-therapy/pricing",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Monitoring blood tests \u00a349.95 each and consultations are extra."
+ },
+ {
+  "provider": "manual",
+  "product": "trt",
+  "strength": "oral",
+  "price": 59.99,
+  "sourceUrl": "https://www.manual.co/testosterone-replacement-therapy/pricing",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "From price. Monitoring blood tests \u00a349.95 each and consultations are extra."
+ },
+ {
+  "provider": "balance-my-hormones",
+  "product": "trt",
+  "strength": "injection",
+  "price": 149,
+  "sourceUrl": "https://balancemyhormones.co.uk/?p=19302",
+  "checkedAt": "2026-12-10",
+  "status": "in-stock",
+  "note": "All-inclusive plan: cypionate vials, monitoring bloods, consultations and supplies."
+ }
+]

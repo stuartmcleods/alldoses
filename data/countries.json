@@ -1,0 +1,37 @@
+[
+ {
+  "code": "uk",
+  "name": "United Kingdom",
+  "currency": "GBP",
+  "symbol": "\u00a3",
+  "live": true,
+  "regulators": [
+   "GPhC",
+   "CQC",
+   "HIS",
+   "MHRA"
+  ]
+ },
+ {
+  "code": "ie",
+  "name": "Ireland",
+  "currency": "EUR",
+  "symbol": "\u20ac",
+  "live": false,
+  "regulators": [
+   "PSI",
+   "HPRA"
+  ]
+ },
+ {
+  "code": "us",
+  "name": "United States",
+  "currency": "USD",
+  "symbol": "$",
+  "live": false,
+  "regulators": [
+   "State boards",
+   "FDA"
+  ]
+ }
+]

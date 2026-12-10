@@ -1,0 +1,89 @@
+[
+ {
+  "provider": "chemist-click",
+  "products": [
+   "mounjaro",
+   "wegovy"
+  ],
+  "code": "WEIGHT20",
+  "amount": 20,
+  "description": "\u00a320 off each pen (introductory offer)",
+  "firstOrderOnly": false,
+  "sourceUrl": "https://www.chemistclick.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "lloyds",
+  "products": [
+   "mounjaro",
+   "wegovy"
+  ],
+  "code": "START40",
+  "amount": 40,
+  "description": "\u00a340 off your first weight loss consultation. Ends 26 Dec 2026.",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://onlinedoctor.lloydspharmacy.com/products/wegovy-semaglutide-weight-loss-injection",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "pharmacy-online",
+  "products": [
+   "mounjaro"
+  ],
+  "code": "NEWWL30",
+  "amount": 30,
+  "description": "\u00a330 off the weight loss service for new customers",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://www.pharmacyonline.co.uk/products/mounjaro",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "zava",
+  "products": [
+   "wegovy-pill"
+  ],
+  "code": "START40",
+  "amount": 40,
+  "description": "\u00a340 off your first order",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://www.zavamed.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "asda",
+  "products": [
+   "wegovy-pill"
+  ],
+  "code": "NCAS40",
+  "amount": 40,
+  "description": "\u00a340 off your first weight loss consultation",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://onlinedoctor.asda.com/uk/wegovy-pill.html",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "medexpress",
+  "products": [
+   "wegovy",
+   "mounjaro"
+  ],
+  "code": null,
+  "amount": 40,
+  "description": "Up to \u00a340 off your first order, plus a price match (terms apply)",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://www.medexpress.co.uk/clinics/weight-loss/wegovy",
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "pharmica",
+  "products": [
+   "mounjaro"
+  ],
+  "code": null,
+  "amount": null,
+  "description": "5% off when you join the newsletter",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-10"
+ }
+]

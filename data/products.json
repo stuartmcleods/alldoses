@@ -1,0 +1,117 @@
+[
+  {
+    "id": "mounjaro",
+    "urlSlug": "mounjaro-price",
+    "brand": "Mounjaro",
+    "generic": "tirzepatide",
+    "maker": "Eli Lilly",
+    "category": "glp1",
+    "form": "pen",
+    "pricing": "per-strength",
+    "dosesPerPack": 4,
+    "packDays": 28,
+    "doseInterval": "weekly",
+    "strengths": [
+      { "id": "2.5mg", "mg": 2.5, "step": 1 },
+      { "id": "5mg", "mg": 5, "step": 2 },
+      { "id": "7.5mg", "mg": 7.5, "step": 3 },
+      { "id": "10mg", "mg": 10, "step": 4 },
+      { "id": "12.5mg", "mg": 12.5, "step": 5 },
+      { "id": "15mg", "mg": 15, "step": 6 }
+    ],
+    "maintenance": "15mg",
+    "summary": "A once-weekly KwikPen. Each pen holds 4 weekly doses. You usually start on 2.5mg and step up every 4 weeks if your prescriber agrees.",
+    "countries": ["uk"]
+  },
+  {
+    "id": "wegovy",
+    "urlSlug": "wegovy-price",
+    "brand": "Wegovy pen",
+    "generic": "semaglutide",
+    "maker": "Novo Nordisk",
+    "category": "glp1",
+    "form": "pen",
+    "pricing": "per-strength",
+    "dosesPerPack": 4,
+    "packDays": 28,
+    "doseInterval": "weekly",
+    "strengths": [
+      { "id": "0.25mg", "mg": 0.25, "step": 1 },
+      { "id": "0.5mg", "mg": 0.5, "step": 2 },
+      { "id": "1mg", "mg": 1, "step": 3 },
+      { "id": "1.7mg", "mg": 1.7, "step": 4 },
+      { "id": "2.4mg", "mg": 2.4, "step": 5 },
+      { "id": "7.2mg", "mg": 7.2, "step": null }
+    ],
+    "maintenance": "2.4mg",
+    "summary": "A once-weekly FlexTouch pen with 4 weekly doses. The usual ladder runs 0.25mg to 2.4mg over 16 weeks. A 7.2mg dose is also licensed for some patients.",
+    "countries": ["uk"]
+  },
+  {
+    "id": "wegovy-pill",
+    "urlSlug": "wegovy-pill-price",
+    "brand": "Wegovy pill",
+    "generic": "oral semaglutide",
+    "maker": "Novo Nordisk",
+    "category": "glp1",
+    "form": "tablet",
+    "pricing": "per-strength",
+    "dosesPerPack": 30,
+    "packDays": 30,
+    "doseInterval": "daily",
+    "strengths": [
+      { "id": "1.5mg", "mg": 1.5, "step": 1 },
+      { "id": "4mg", "mg": 4, "step": 2 },
+      { "id": "9mg", "mg": 9, "step": 3 },
+      { "id": "25mg", "mg": 25, "step": 4 }
+    ],
+    "maintenance": "25mg",
+    "summary": "A once-daily tablet approved by the MHRA in June 2026. Packs hold 30 tablets. You step up each month from 1.5mg towards 25mg.",
+    "countries": ["uk"]
+  },
+  {
+    "id": "foundayo",
+    "urlSlug": "foundayo-price",
+    "brand": "Foundayo",
+    "generic": "orforglipron",
+    "maker": "Eli Lilly",
+    "category": "glp1",
+    "form": "tablet",
+    "pricing": "per-strength",
+    "dosesPerPack": 30,
+    "packDays": 30,
+    "doseInterval": "daily",
+    "strengths": [
+      { "id": "0.8mg", "mg": 0.8, "step": 1 },
+      { "id": "2.5mg", "mg": 2.5, "step": 2 },
+      { "id": "5.5mg", "mg": 5.5, "step": 3 },
+      { "id": "9mg", "mg": 9, "step": 4 },
+      { "id": "14.5mg", "mg": 14.5, "step": 5 },
+      { "id": "17.2mg", "mg": 17.2, "step": 6 }
+    ],
+    "maintenance": "17.2mg",
+    "summary": "A once-daily GLP-1 tablet with no food or water timing rules. Strengths step up monthly from 0.8mg to 17.2mg. We assume a 30-day pack.",
+    "countries": ["uk"]
+  },
+  {
+    "id": "trt",
+    "urlSlug": "trt-price",
+    "brand": "TRT",
+    "generic": "testosterone",
+    "maker": "Various",
+    "category": "trt",
+    "form": "plan",
+    "pricing": "monthly-plan",
+    "dosesPerPack": null,
+    "packDays": 30,
+    "doseInterval": "varies",
+    "strengths": [
+      { "id": "injection", "mg": null, "step": null, "label": "Injection" },
+      { "id": "gel", "mg": null, "step": null, "label": "Gel or topical" },
+      { "id": "oral", "mg": null, "step": null, "label": "Oral" }
+    ],
+    "maintenance": null,
+    "summary": "Testosterone replacement therapy from UK clinics, priced as a monthly plan. What each plan includes (blood tests, consultations, supplies) varies a lot, so read the notes.",
+    "countries": ["uk"]
+  }
+]

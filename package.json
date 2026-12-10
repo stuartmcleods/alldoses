@@ -1,0 +1,29 @@
+{
+  "name": "alldoses",
+  "version": "1.0.0",
+  "description": "AllDoses: UK price comparison for licensed GLP-1 and TRT treatments",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "seed:sql": "node scripts/seed-sql.mjs > supabase/seed.sql",
+    "preview": "node scripts/build-preview.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "marked": "^18.4.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9"
+  },
+  "private": true
+}
