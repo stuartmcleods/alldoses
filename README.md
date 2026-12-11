@@ -44,3 +44,9 @@ The anon key can only read catalogue tables and the `dataset_v1` view. Email sig
 
 ## Deploy (Vercel)
 Import the repo in Vercel (framework: Next.js), add the env vars above, then point alldoses.com at the project.
+
+## Email alerts
+- Sign-up (`/api/subscribe`) stores the email and sends a confirm link (double opt-in). Nothing is sent until the address is confirmed.
+- `/api/cron/price-alerts` runs daily at 08:00 UTC (`vercel.json`). It reads `recent_price_drops()` from Supabase and emails confirmed subscribers, at most once a day each.
+- Every email has a one-click unsubscribe (`List-Unsubscribe` header and footer link).
+- Setup: run `supabase/migrations/002_alerts.sql`, create a Resend account, verify alldoses.com (adds DNS records), then set `RESEND_API_KEY`, `ALERTS_FROM` and `CRON_SECRET` in Vercel. Without a key, emails are logged and skipped.
