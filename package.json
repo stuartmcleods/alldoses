@@ -8,7 +8,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "seed:sql": "node scripts/seed-sql.mjs > supabase/seed.sql",
-    "preview": "node scripts/build-preview.mjs"
+    "preview": "node scripts/build-preview.mjs",
+    "check:prices": "node scripts/check-prices.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "license": "UNLICENSED",
   "dependencies": {
@@ -23,6 +25,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.0",
     "typescript": "5.9"
   },
   "private": true

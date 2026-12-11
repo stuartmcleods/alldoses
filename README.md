@@ -44,3 +44,11 @@ The anon key can only read catalogue tables and the `dataset_v1` view. Email sig
 
 ## Deploy (Vercel)
 Import the repo in Vercel (framework: Next.js), add the env vars above, then point alldoses.com at the project.
+
+## Daily price checker
+`.github/workflows/price-check.yml` runs `scripts/check-prices.mjs --browser` at 06:00 UTC.
+- For each provider price page it checks robots.txt, fetches the page (falling back to headless Chromium when prices are built by JavaScript), and looks for every stored price.
+- Confirmed prices get `checked_at` moved to today in Supabase (needs `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as repo secrets).
+- Anything it can't find goes into an open "Prices to review" issue, with nearby prices from the page. It never changes a price on its own: a person updates it.
+- Waits 3 seconds between requests to the same site and identifies itself as AllDosesPriceCheck.
+- Run locally: `npm run check:prices -- --provider chemist4u`. Tests: `npm test`.
