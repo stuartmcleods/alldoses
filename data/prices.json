@@ -837,5 +837,413 @@
   "checkedAt": "2026-12-10",
   "status": "in-stock",
   "note": "All-inclusive plan: cypionate vials, monitoring bloods, consultations and supplies."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 169,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 199.99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 259.99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 279.99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 299.99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 319.99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/mounjaro/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One-off prices. A 12-month plan is cheaper per pen (from \u00a3114) but has a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 99,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 119,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 125,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 169,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 189,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "simple-online-pharmacy",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 265,
+  "sourceUrl": "https://www.simpleonlinepharmacy.co.uk/weight-loss/wegovy/",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Pay-as-you-go prices. 12-month plan prices are lower but carry a \u00a350 early cancellation fee."
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 139.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 187.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 247.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 277.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 287.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 299.98,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 88.96,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 108.96,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 124.99,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 168.96,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 188.96,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 249.98,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock"
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 199,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 229,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 279,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 309,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 329,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "numan",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 339,
+  "sourceUrl": "https://www.numan.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "Monthly price before plan discounts. Includes coaching, app and clinician access."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "2.5mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "out-of-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "5mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "7.5mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "10mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "12.5mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "treated",
+  "product": "mounjaro",
+  "strength": "15mg",
+  "price": 279.95,
+  "sourceUrl": "https://uk.treated.com/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "One price for every strength. 2.5mg was shown out of stock."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "0.25mg",
+  "price": 119,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "0.5mg",
+  "price": 139,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "1mg",
+  "price": 169,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "1.7mg",
+  "price": 189,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "2.4mg",
+  "price": 199,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
+ },
+ {
+  "provider": "morrisons-clinic",
+  "product": "wegovy",
+  "strength": "7.2mg",
+  "price": 279,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14",
+  "status": "in-stock",
+  "note": "0.25mg is \u00a369 for a first starter pen, \u00a3119 after that."
  }
 ]

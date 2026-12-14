@@ -39,7 +39,7 @@ export function courseCost(d: Dataset, p: Product, packs: number): CourseRow[] {
 }
 
 export function pricesFor(d: Dataset, productId: string, strengthId?: string) {
-  return d.prices.filter((x) => x.product === productId && (!strengthId || x.strength === strengthId)).sort((a, b) => a.price - b.price);
+  return d.prices.filter((x) => x.product === productId && x.status !== "out-of-stock" && (!strengthId || x.strength === strengthId)).sort((a, b) => a.price - b.price);
 }
 
 export function stats(list: Price[]) {

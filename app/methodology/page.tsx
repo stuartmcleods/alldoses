@@ -14,6 +14,9 @@ export default function Page() {
       <p>Discount codes and first-order offers are shown separately, because they usually apply once.</p>
       <h2>Order of results</h2>
       <p>Results are always ordered by price. Paid or featured listings are labelled and never change the order.</p>
+      <h2>Finding every provider</h2>
+      <p>We build our list of providers from the official registers: the Care Quality Commission (CQC) register of online doctors in England, the General Pharmaceutical Council (GPhC) register of pharmacies, and the Healthcare Improvement Scotland, Healthcare Inspectorate Wales and RQIA registers. We also use search to spot names, then check each provider on its own website and on the register.</p>
+      <p className="small">Contains CQC data, available under the Open Government Licence v3.0.</p>
       <h2>Spotted a wrong price?</h2>
       <p>Tell us at hello@alldoses.com and we will recheck it.</p>
     </div></section>

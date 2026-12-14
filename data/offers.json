@@ -85,5 +85,30 @@
   "firstOrderOnly": true,
   "sourceUrl": "https://www.pharmica.co.uk/weight-loss/mounjaro/",
   "checkedAt": "2026-12-10"
+ },
+ {
+  "provider": "oxford-online-pharmacy",
+  "products": [
+   "mounjaro",
+   "wegovy"
+  ],
+  "code": "WNEW20",
+  "amount": 20,
+  "description": "\u00a320 off weight loss treatment for new customers",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://www.oxfordonlinepharmacy.co.uk/weight-loss/mounjaro",
+  "checkedAt": "2026-12-14"
+ },
+ {
+  "provider": "morrisons-clinic",
+  "products": [
+   "wegovy"
+  ],
+  "code": null,
+  "amount": 50,
+  "description": "First 0.25mg starter pen \u00a369 instead of \u00a3119",
+  "firstOrderOnly": true,
+  "sourceUrl": "https://clinic.morrisons.com/weight-loss-service/wegovy",
+  "checkedAt": "2026-12-14"
  }
 ]
