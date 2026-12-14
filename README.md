@@ -44,3 +44,8 @@ The anon key can only read catalogue tables and the `dataset_v1` view. Email sig
 
 ## Deploy (Vercel)
 Import the repo in Vercel (framework: Next.js), add the env vars above, then point alldoses.com at the project.
+
+## Provider coverage
+- `data/registry/cqc-remote.json`: online-doctor pool from the CQC register (OGL v3). Rebuild with `python3 scripts/registry/cqc_candidates.py <HSCA_Active_Locations.ods>` (needs LibreOffice and openpyxl).
+- `data/registry/known-sellers.json`: every UK GLP-1/TRT provider we know of and whether we list it.
+- `node scripts/registry/coverage.mjs`: coverage report (listed vs known, plus the CQC shortlist still to screen).

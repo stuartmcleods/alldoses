@@ -1,0 +1,536 @@
+{
+ "updated": "2026-12-14",
+ "note": "Search results and other comparison sites are used only to discover names. Prices always come from the provider's own page.",
+ "sellers": [
+  {
+   "name": "Chemist4U",
+   "website": "chemist-4-u.com",
+   "providerId": "chemist4u",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Pharmica",
+   "website": "pharmica.co.uk",
+   "providerId": "pharmica",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Chemist Click",
+   "website": "chemistclick.co.uk",
+   "providerId": "chemist-click",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Pharmacy Online",
+   "website": "pharmacyonline.co.uk",
+   "providerId": "pharmacy-online",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "The Independent Pharmacy",
+   "website": "theindependentpharmacy.co.uk",
+   "providerId": "independent-pharmacy",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "MedExpress",
+   "website": "medexpress.co.uk",
+   "providerId": "medexpress",
+   "status": "listed-with-prices",
+   "registers": [],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "LloydsPharmacy Online Doctor",
+   "website": "onlinedoctor.lloydspharmacy.com",
+   "providerId": "lloyds",
+   "status": "listed-with-prices",
+   "registers": [],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "ZAVA",
+   "website": "zavamed.com",
+   "providerId": "zava",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc",
+    "cqc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Asda Online Doctor",
+   "website": "onlinedoctor.asda.com",
+   "providerId": "asda",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc",
+    "cqc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Numan",
+   "website": "numan.com",
+   "providerId": "numan",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc",
+    "cqc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Manual",
+   "website": "manual.co",
+   "providerId": "manual",
+   "status": "listed-with-prices",
+   "registers": [],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Balance My Hormones",
+   "website": "balancemyhormones.co.uk",
+   "providerId": "balance-my-hormones",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc",
+    "cqc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Talo",
+   "website": "jointalo.com",
+   "providerId": "talo",
+   "status": "listed-no-prices",
+   "registers": [
+    "his"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Simple Online Pharmacy",
+   "website": "simpleonlinepharmacy.co.uk",
+   "providerId": "simple-online-pharmacy",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Oxford Online Pharmacy",
+   "website": "oxfordonlinepharmacy.co.uk",
+   "providerId": "oxford-online-pharmacy",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Treated.com",
+   "website": "uk.treated.com",
+   "providerId": "treated",
+   "status": "listed-with-prices",
+   "registers": [
+    "gphc",
+    "cqc"
+   ],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Morrisons Clinic",
+   "website": "clinic.morrisons.com",
+   "providerId": "morrisons-clinic",
+   "status": "listed-with-prices",
+   "registers": [],
+   "foundVia": [
+    "provider-site"
+   ],
+   "note": null
+  },
+  {
+   "name": "Boots Online Doctor",
+   "website": "onlinedoctor.boots.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc",
+    "search"
+   ],
+   "cqcProvider": "Boots Digital Health Limited",
+   "note": "Prices sit behind a service page we couldn't read yet."
+  },
+  {
+   "name": "Superdrug Online Doctor",
+   "website": "onlinedoctor.superdrug.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc",
+    "search"
+   ],
+   "cqcProvider": "Superdrug Stores Plc",
+   "note": "Price table needs a second check before listing."
+  },
+  {
+   "name": "Pharmacy2U",
+   "website": "pharmacy2u.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": "Price table loads with JavaScript; the daily checker's browser mode should read it."
+  },
+  {
+   "name": "Juniper",
+   "website": "myjuniper.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc",
+    "search"
+   ],
+   "cqcProvider": "Fill Function UK Limited",
+   "note": "Programme pricing."
+  },
+  {
+   "name": "Voy",
+   "website": "joinvoy.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": "Publishes plan prices, not per-strength prices."
+  },
+  {
+   "name": "Medino",
+   "website": "medino.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": "Site refused our page fetch."
+  },
+  {
+   "name": "SheMed",
+   "website": "shemed.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Second Nature",
+   "website": "secondnature.io",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Holland & Barrett weight loss",
+   "website": "weightloss.services.hollandandbarrett.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "The Care Pharmacy",
+   "website": "thecarepharmacy.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Click2Pharmacy",
+   "website": "click2pharmacy.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": "Price table dated September 2026, so not listed until it is updated."
+  },
+  {
+   "name": "Rowlands Pharmacy",
+   "website": "rowlandspharmacy.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Lola Health",
+   "website": "lolahealth.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Doctor Fox",
+   "website": "doctorfox.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Index Medical Limited",
+   "note": "Sells weight loss treatment; to confirm GLP-1 range."
+  },
+  {
+   "name": "Webmed Pharmacy",
+   "website": "webmedpharmacy.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Antrobus Medical Limited",
+   "note": "To confirm GLP-1 range."
+  },
+  {
+   "name": "The Online Clinic",
+   "website": "theonlineclinic.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Online Clinic (UK) Limited",
+   "note": "To confirm GLP-1 range."
+  },
+  {
+   "name": "HeliosX",
+   "website": "heliosx.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Central Medical Solutions Ltd",
+   "note": "Runs several online clinic brands; to confirm."
+  },
+  {
+   "name": "The Weight Care Clinic",
+   "website": "theweightcareclinic.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "The Weight Care Clinic Ltd",
+   "note": null
+  },
+  {
+   "name": "Optimise Health Clinic",
+   "website": "optimisehealthclinic.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "glp1",
+    "trt"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Optimise Health Clinics Ltd",
+   "note": "To confirm treatments."
+  },
+  {
+   "name": "Get Real Man",
+   "website": "getrealman.com",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "trt"
+   ],
+   "foundVia": [
+    "cqc"
+   ],
+   "cqcProvider": "Get Real Health Limited",
+   "note": "To confirm treatments."
+  },
+  {
+   "name": "Optimale",
+   "website": "optimale.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "trt"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  },
+  {
+   "name": "Leger Clinic",
+   "website": "legerclinic.co.uk",
+   "providerId": null,
+   "status": "to-add",
+   "sells": [
+    "trt"
+   ],
+   "foundVia": [
+    "search"
+   ],
+   "cqcProvider": null,
+   "note": null
+  }
+ ]
+}

@@ -180,5 +180,61 @@
     "affiliateUrl": null,
     "tier": "listed",
     "notes": "Glasgow online clinic regulated by Healthcare Improvement Scotland. Prices to be added."
+  },
+  {
+    "type": "online-pharmacy",
+    "country": "uk",
+    "gphc": "9011287",
+    "cqc": null,
+    "his": null,
+    "affiliateUrl": null,
+    "tier": "listed",
+    "notes": "GPhC number taken from the register link on its site.",
+    "id": "simple-online-pharmacy",
+    "name": "Simple Online Pharmacy",
+    "website": "https://www.simpleonlinepharmacy.co.uk",
+    "delivery": "Free delivery on plan orders. 12-month plans have a £50 early cancellation fee."
+  },
+  {
+    "type": "online-pharmacy",
+    "country": "uk",
+    "gphc": "9012796",
+    "cqc": null,
+    "his": null,
+    "affiliateUrl": null,
+    "tier": "listed",
+    "notes": "GPhC number taken from the register link on its site.",
+    "id": "oxford-online-pharmacy",
+    "name": "Oxford Online Pharmacy",
+    "website": "https://www.oxfordonlinepharmacy.co.uk",
+    "delivery": "Free consultation. Delivery options shown at checkout."
+  },
+  {
+    "type": "online-clinic",
+    "country": "uk",
+    "gphc": "9010946",
+    "cqc": "1-5842191766",
+    "his": null,
+    "affiliateUrl": null,
+    "tier": "listed",
+    "notes": "HR Healthcare Ltd (Webcare Group).",
+    "id": "treated",
+    "name": "Treated.com",
+    "website": "https://uk.treated.com",
+    "delivery": "Express 24-hour courier and clinician consultation included."
+  },
+  {
+    "type": "online-clinic",
+    "country": "uk",
+    "gphc": null,
+    "cqc": null,
+    "his": null,
+    "affiliateUrl": null,
+    "tier": "listed",
+    "notes": "Run with Phlo Technologies Ltd. Registration numbers to be added after we check the registers.",
+    "id": "morrisons-clinic",
+    "name": "Morrisons Clinic",
+    "website": "https://clinic.morrisons.com",
+    "delivery": "Free delivery."
   }
 ]
